@@ -1,0 +1,10 @@
+{
+  "List ${applicationName} profiles": {
+    "phrase.1": "Toon ${applicationName}-profielen",
+    "phrase.2": "Geef ${applicationName}-profielen weer"
+  },
+  "Switch ${applicationName} profile": {
+    "phrase.1": "Wissel ${applicationName}-profiel",
+    "phrase.2": "Wijzig ${applicationName}-profiel"
+  }
+}

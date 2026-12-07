@@ -1,0 +1,17 @@
+{
+  "CoolDock Layout": "CoolDock-indeling",
+  "CoolDock Profile": "CoolDock-profiel",
+  "NSAppleEventsUsageDescription": "CoolDock gebruikt automatisering om het afspelen van media te bedienen en uit te lezen, browsermedia en de widgets voor Mail en Notities te lezen, de Prullenmand via Finder te tonen, Agenda-activiteiten te openen, je opdrachten uit de Opdrachten-app uit te voeren en gesproken memo's te bewaren.",
+  "NSBluetoothAlwaysUsageDescription": "CoolDock leest de namen, verbindingsstatus en batterijniveaus van Bluetooth-accessoires voor de batterijwidgets.",
+  "NSCalendarsFullAccessUsageDescription": "CoolDock toont de agenda-activiteiten van vandaag in de agendawidget.",
+  "NSCalendarsUsageDescription": "CoolDock toont de agenda-activiteiten van vandaag in de agendawidget.",
+  "NSContactsUsageDescription": "CoolDock toont je favoriete contacten in de widget Snelle contacten.",
+  "NSHomeKitUsageDescription": "CoolDock gebruikt HomeKit om accessoires en scènes uit je Apple Home (Woning) te tonen en te bedienen.",
+  "NSLocalNetworkUsageDescription": "CoolDock maakt verbinding met je Home Assistant-server in het lokale netwerk om je verbonden apparaten in huis te tonen en te bedienen.",
+  "NSLocationUsageDescription": "CoolDock toont het lokale weer in de weerwidgets.",
+  "NSLocationWhenInUseUsageDescription": "CoolDock toont het lokale weer in de weerwidgets.",
+  "NSMicrophoneUsageDescription": "CoolDock gebruikt de microfoon voor de widget Microfoon dempen en voor het opnemen van gesproken memo's.",
+  "NSPhotoLibraryUsageDescription": "CoolDock toont je meest recente foto in de widget Foto's.",
+  "NSRemindersFullAccessUsageDescription": "CoolDock toont je herinneringen in de herinneringenwidgets.",
+  "NSRemindersUsageDescription": "CoolDock toont je herinneringen in de herinneringenwidgets."
+}

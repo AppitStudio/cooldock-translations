@@ -1,0 +1,17 @@
+{
+  "CoolDock Layout": "CoolDockレイアウト",
+  "CoolDock Profile": "CoolDockプロファイル",
+  "NSAppleEventsUsageDescription": "CoolDockはオートメーションを使用して、メディア再生の操作と情報の読み取り、ブラウザのメディアや「メール」「メモ」ウィジェットの読み取り、Finderでのゴミ箱の表示、「カレンダー」のイベントを開く操作、「ショートカット」アプリのショートカットの実行、ボイスメモの保存を行います。",
+  "NSBluetoothAlwaysUsageDescription": "CoolDockは、バッテリーウィジェットのためにBluetoothアクセサリの名前、接続状況、バッテリー残量を読み取ります。",
+  "NSCalendarsFullAccessUsageDescription": "CoolDockは、カレンダーウィジェットに今日のカレンダーイベントを表示します。",
+  "NSCalendarsUsageDescription": "CoolDockは、カレンダーウィジェットに今日のカレンダーイベントを表示します。",
+  "NSContactsUsageDescription": "CoolDockは、「クイック連絡先」ウィジェットによく使う連絡先を表示します。",
+  "NSHomeKitUsageDescription": "CoolDockは、HomeKitを使用してApple Homeのアクセサリとシーンを一覧表示し、操作します。",
+  "NSLocalNetworkUsageDescription": "CoolDockは、ローカルネットワーク上のHome Assistantサーバに接続して、接続されたホームデバイスを表示・操作します。",
+  "NSLocationUsageDescription": "CoolDockは、天気ウィジェットに現在地の天気を表示します。",
+  "NSLocationWhenInUseUsageDescription": "CoolDockは、天気ウィジェットに現在地の天気を表示します。",
+  "NSMicrophoneUsageDescription": "CoolDockは、「マイク消音」ウィジェットおよび「ボイスメモ」の録音にマイクを使用します。",
+  "NSPhotoLibraryUsageDescription": "CoolDockは、「写真」ウィジェットに最新の写真を表示します。",
+  "NSRemindersFullAccessUsageDescription": "CoolDockは、リマインダーウィジェットにリマインダーを表示します。",
+  "NSRemindersUsageDescription": "CoolDockは、リマインダーウィジェットにリマインダーを表示します。"
+}

@@ -1,0 +1,17 @@
+{
+  "CoolDock Layout": "CoolDock布局",
+  "CoolDock Profile": "CoolDock配置文件",
+  "NSAppleEventsUsageDescription": "CoolDock使用自动化功能来控制和读取媒体播放、读取浏览器媒体以及“邮件”和“备忘录”小组件、通过“访达”显示废纸篓、打开“日历”日程、运行“快捷指令”App中的快捷指令，以及保存语音备忘录。",
+  "NSBluetoothAlwaysUsageDescription": "CoolDock会读取蓝牙配件的名称、连接状态和电池电量，用于其电池小组件。",
+  "NSCalendarsFullAccessUsageDescription": "CoolDock会在日历小组件中显示今天的日程。",
+  "NSCalendarsUsageDescription": "CoolDock会在日历小组件中显示今天的日程。",
+  "NSContactsUsageDescription": "CoolDock会在“常用联系人”小组件中显示你的常用联系人。",
+  "NSHomeKitUsageDescription": "CoolDock使用HomeKit来列出和控制你的Apple Home中的配件和场景。",
+  "NSLocalNetworkUsageDescription": "CoolDock会连接本地网络上的Home Assistant服务器，以显示和控制你已连接的家居设备。",
+  "NSLocationUsageDescription": "CoolDock会在天气小组件中显示当地天气。",
+  "NSLocationWhenInUseUsageDescription": "CoolDock会在天气小组件中显示当地天气。",
+  "NSMicrophoneUsageDescription": "CoolDock会将麦克风用于“麦克风静音”小组件和语音备忘录录音。",
+  "NSPhotoLibraryUsageDescription": "CoolDock会在“照片”小组件中显示你最近的一张照片。",
+  "NSRemindersFullAccessUsageDescription": "CoolDock会在提醒事项小组件中显示你的提醒事项。",
+  "NSRemindersUsageDescription": "CoolDock会在提醒事项小组件中显示你的提醒事项。"
+}

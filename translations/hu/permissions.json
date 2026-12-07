@@ -1,0 +1,17 @@
+{
+  "CoolDock Layout": "CoolDock-elrendezés",
+  "CoolDock Profile": "CoolDock-profil",
+  "NSAppleEventsUsageDescription": "A CoolDock automatizálással vezérli és olvassa a médialejátszást, olvassa a böngészőben játszott médiát, valamint a Mail és a Jegyzetek widgetek adatait, a Finderen keresztül jeleníti meg a Kukát, megnyitja a Naptár eseményeit, futtatja a Parancsok alkalmazásban létrehozott parancsaidat, és menti a hangjegyzeteket.",
+  "NSBluetoothAlwaysUsageDescription": "A CoolDock az akkumulátor-widgetekhez beolvassa a Bluetooth-kiegészítők nevét, csatlakozási állapotát és akkumulátorszintjét.",
+  "NSCalendarsFullAccessUsageDescription": "A CoolDock a naptárwidgetben megjeleníti a mai naptáreseményeket.",
+  "NSCalendarsUsageDescription": "A CoolDock a naptárwidgetben megjeleníti a mai naptáreseményeket.",
+  "NSContactsUsageDescription": "A CoolDock a Gyorskontaktok widgetben megjeleníti a kedvenc kontaktjaidat.",
+  "NSHomeKitUsageDescription": "A CoolDock a HomeKit segítségével listázza és vezérli az Apple Otthon kiegészítőit és jeleneteit.",
+  "NSLocalNetworkUsageDescription": "A CoolDock a helyi hálózaton csatlakozik a Home Assistant-kiszolgálódhoz, hogy megjelenítse és vezérelje a csatlakoztatott otthoni eszközeidet.",
+  "NSLocationUsageDescription": "A CoolDock az időjárás-widgetekben megjeleníti a helyi időjárást.",
+  "NSLocationWhenInUseUsageDescription": "A CoolDock az időjárás-widgetekben megjeleníti a helyi időjárást.",
+  "NSMicrophoneUsageDescription": "A CoolDock a mikrofont a Mikrofon némítása widgethez és a Hangjegyzet-felvételhez használja.",
+  "NSPhotoLibraryUsageDescription": "A CoolDock a Fotók widgetben megjeleníti a legutóbbi fotódat.",
+  "NSRemindersFullAccessUsageDescription": "A CoolDock az emlékeztető-widgetekben megjeleníti az emlékeztetőidet.",
+  "NSRemindersUsageDescription": "A CoolDock az emlékeztető-widgetekben megjeleníti az emlékeztetőidet."
+}

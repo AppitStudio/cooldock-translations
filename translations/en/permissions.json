@@ -1,0 +1,17 @@
+{
+  "CoolDock Layout": "CoolDock Layout",
+  "CoolDock Profile": "CoolDock Profile",
+  "NSAppleEventsUsageDescription": "CoolDock uses automation to control and read media playback, read browser media and Mail and Notes widgets, show Trash through Finder, open Calendar events, run your shortcuts from the Shortcuts app, and save voice memos.",
+  "NSBluetoothAlwaysUsageDescription": "CoolDock reads Bluetooth accessory names, connection status, and battery levels for its battery widgets.",
+  "NSCalendarsFullAccessUsageDescription": "CoolDock displays today's calendar events in the calendar widget.",
+  "NSCalendarsUsageDescription": "CoolDock displays today's calendar events in the calendar widget.",
+  "NSContactsUsageDescription": "CoolDock shows your favorite contacts in the Quick Contacts widget.",
+  "NSHomeKitUsageDescription": "CoolDock uses HomeKit to list and control accessories and scenes from your Apple Home.",
+  "NSLocalNetworkUsageDescription": "CoolDock connects to your Home Assistant server on the local network to display and control your connected home devices.",
+  "NSLocationUsageDescription": "CoolDock shows local weather in the weather widgets.",
+  "NSLocationWhenInUseUsageDescription": "CoolDock shows local weather in the weather widgets.",
+  "NSMicrophoneUsageDescription": "CoolDock uses the microphone for the Mic Mute widget and Voice Memo recording.",
+  "NSPhotoLibraryUsageDescription": "CoolDock displays your most recent photo in the Photos widget.",
+  "NSRemindersFullAccessUsageDescription": "CoolDock displays your reminders in the reminders widgets.",
+  "NSRemindersUsageDescription": "CoolDock displays your reminders in the reminders widgets."
+}

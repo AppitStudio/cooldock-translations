@@ -1,0 +1,22 @@
+name: Check translations
+on: [pull_request, push]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Validate published catalogs
+        if: github.event_name == 'push'
+        run: python3 -I tools/check_translations.py
+      - name: Validate proposed translations with the base branch checker
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git show "$BASE:tools/check_translations.py" > "$RUNNER_TEMP/check_translations.py"
+          python3 -I "$RUNNER_TEMP/check_translations.py" --base "$BASE"

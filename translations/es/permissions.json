@@ -1,0 +1,17 @@
+{
+  "CoolDock Layout": "Disposición de CoolDock",
+  "CoolDock Profile": "Perfil de CoolDock",
+  "NSAppleEventsUsageDescription": "CoolDock usa Automatización para controlar y leer la reproducción multimedia, leer el contenido multimedia del navegador y los widgets de Mail y Notas, mostrar la Papelera a través del Finder, abrir eventos de Calendario, ejecutar tus atajos de la app Atajos y guardar notas de voz.",
+  "NSBluetoothAlwaysUsageDescription": "CoolDock lee los nombres, el estado de conexión y el nivel de batería de los accesorios Bluetooth para sus widgets de batería.",
+  "NSCalendarsFullAccessUsageDescription": "CoolDock muestra los eventos de hoy del calendario en el widget de calendario.",
+  "NSCalendarsUsageDescription": "CoolDock muestra los eventos de hoy del calendario en el widget de calendario.",
+  "NSContactsUsageDescription": "CoolDock muestra tus contactos favoritos en el widget Contactos rápidos.",
+  "NSHomeKitUsageDescription": "CoolDock usa HomeKit para mostrar y controlar los accesorios y ambientes de tu Apple Home.",
+  "NSLocalNetworkUsageDescription": "CoolDock se conecta a tu servidor de Home Assistant en la red local para mostrar y controlar tus dispositivos domésticos conectados.",
+  "NSLocationUsageDescription": "CoolDock muestra el tiempo local en los widgets del tiempo.",
+  "NSLocationWhenInUseUsageDescription": "CoolDock muestra el tiempo local en los widgets del tiempo.",
+  "NSMicrophoneUsageDescription": "CoolDock usa el micrófono para el widget Silenciar micrófono y para grabar notas de voz.",
+  "NSPhotoLibraryUsageDescription": "CoolDock muestra tu foto más reciente en el widget Fotos.",
+  "NSRemindersFullAccessUsageDescription": "CoolDock muestra tus recordatorios en los widgets de recordatorios.",
+  "NSRemindersUsageDescription": "CoolDock muestra tus recordatorios en los widgets de recordatorios."
+}

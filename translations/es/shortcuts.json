@@ -1,0 +1,9 @@
+{
+  "List ${applicationName} profiles": {
+    "phrase.1": "Listar los perfiles de ${applicationName}"
+  },
+  "Switch ${applicationName} profile": {
+    "phrase.1": "Cambiar el perfil de ${applicationName}",
+    "phrase.2": "Cambiar de perfil en ${applicationName}"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "List ${applicationName} profiles": {
+    "phrase.1": "${applicationName}-profilok listázása"
+  },
+  "Switch ${applicationName} profile": {
+    "phrase.1": "${applicationName}-profil váltása",
+    "phrase.2": "${applicationName}-profil módosítása"
+  }
+}

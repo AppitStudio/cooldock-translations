@@ -1,0 +1,9 @@
+{
+  "List ${applicationName} profiles": {
+    "phrase.1": "列出${applicationName}配置文件"
+  },
+  "Switch ${applicationName} profile": {
+    "phrase.1": "切换${applicationName}配置文件",
+    "phrase.2": "更改${applicationName}配置文件"
+  }
+}
